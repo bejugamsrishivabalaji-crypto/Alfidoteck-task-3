@@ -122,3 +122,11 @@ DOM manipulation
 Event handling
 UI/UX design
 State management in vanilla JavaScript
+
+live link
+
+https://alfidoteck-task-3.vercel.app/
+
+documantation link 
+
+https://docs.google.com/document/d/176X2Be_jOas6A5KE2KTLE9cvUobfkM0QHR9R989W5vs/edit?usp=sharing
